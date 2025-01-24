@@ -33,4 +33,4 @@
 
 と表示されます。
 
-数式表記に関する詳細は https://docs.github.com/ja/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions を参照してください。
+数式の記法に関する詳細は https://docs.github.com/ja/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions を参照してください。
