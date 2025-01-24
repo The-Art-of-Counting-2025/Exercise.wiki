@@ -16,7 +16,7 @@
 * [[Chapter 7|Chapter-7]]
 * [[Chapter 8|Chapter-8]]
 
-ページの記述にはMarkdown記法を用いることができます（それ以外にMediaWiki等の記法も使えるようです）。Markdown中に`math`コードブロックを作成することで数式が記述できます。例えば
+ページの作成にはMarkdown記法を用いることができます（それ以外にMediaWiki等の記法も使えるようです）。Markdown中に`math`コードブロックを作成することで数式が記述できます。例えば
 
 <pre><code>
 ```math
