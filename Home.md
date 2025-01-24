@@ -1,0 +1,1 @@
+* 本Wikiは [Combinatorics: The Art of Counting](https://users.math.msu.edu/users/bsagan/Books/Aoc/final.pdf) の章末問題に対する回答を記載場所です
