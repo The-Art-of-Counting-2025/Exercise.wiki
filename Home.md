@@ -6,7 +6,7 @@
 
 第n章のm番目の Exercise に対する解答は `Exercise ${n}.${m}` というタイトルのページに記載します。例えば、第1章の2番目の Exercise に対する解答を作成するには `Exercise 1.2` というタイトルのページを作成してください（ページの作成は本Wiki右上の New Pageから行えます）。
 
-各章ごとの Exercise 一覧は以下のリンクから確認できます。
+各章ごとの Exercise に対する解答一覧は以下のリンクから確認できます。
 * [[Chapter 1|Chapter-1]]
 * [[Chapter 2|Chapter-2]]
 * [[Chapter 3|Chapter-3]]
