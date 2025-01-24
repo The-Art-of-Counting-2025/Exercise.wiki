@@ -16,4 +16,21 @@
 * [[Chapter 7|Chapter-7]]
 * [[Chapter 8|Chapter-8]]
 
-ページは以下の軽量マークアップ言語を用いて記載できます。
+ページの記述にはMarkdown記法を用いることができます（それ以外にMediaWiki等の記法も使えるようです）。Markdown中に`math`コードブロックを作成することで数式が記述できます。例えば
+
+<pre><code>
+```math
+\binom{n}{k} = \frac{n!}{k! (n-k)!}
+```
+</code></pre>
+
+と記載することで
+
+
+```math
+\binom{n}{k} = \frac{n!}{k! (n-k)!}
+```
+
+と表示されます。
+
+数式表記に関する詳細は https://docs.github.com/ja/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions を参照してください。
