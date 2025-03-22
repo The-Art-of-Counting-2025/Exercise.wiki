@@ -3,7 +3,7 @@
 # Solution
 by りーふ
 
-$k = n$ のときは自明．ある整数 $i \geq 2$ で $n = ik$ とすると，
+$n = k$ のときは自明．ある整数 $i \geq 2$ で $n = ik$ とすると，
 Cor. 1.1.3より， 
 ```math
 F_{n} = F_{(i-1)k + ik} = F_{(i-1)k - 1}F_k + F_kF_{k+1} = (F_{(i-1)k - 1} + F_{k+1})F_k
