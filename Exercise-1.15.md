@@ -12,6 +12,8 @@ Finally try to describe your bijection in a noninductive manner.
 
 # Solution
 
-WIP : Nachia
+Nachia
+
+これが全単射です
 
 ![image](https://github.com/user-attachments/assets/e471f948-0037-486b-9580-c00318a01444)
