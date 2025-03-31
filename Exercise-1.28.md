@@ -3,4 +3,6 @@
 
 # Solution
 
+by physics
+
 ある特定の有向辺に注目した時、その辺は $\sum_{v \in V} {\rm ideg} v, \sum_{v \in V} {\rm odeg} v, |A|$ すべてに $1$ ずつ寄与するので明らか。グラフ中の辺の数で数学的帰納法を回せば証明になりそう。
