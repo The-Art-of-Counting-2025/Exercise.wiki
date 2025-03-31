@@ -9,3 +9,9 @@ self-conjugate であるような $n$ の分割の個数は、要素が相異な
 Hint: Use Young diagrams and try to guess a bijection inductively by first seeing what it has to be for small $n$.
 Then try to construct a bijection for $n+1$ which will be consistent in some way with the one for previous values.
 Finally try to describe your bijection in a noninductive manner.
+
+# Solution
+
+WIP : Nachia
+
+![image](https://github.com/user-attachments/assets/e471f948-0037-486b-9580-c00318a01444)
