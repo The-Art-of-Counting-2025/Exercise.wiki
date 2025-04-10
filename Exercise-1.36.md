@@ -8,7 +8,8 @@ by えすびて
 
 (a)
 * → 対偶を示す：
-![image](https://github.com/user-attachments/assets/c1839c37-acf1-42c9-9c72-3abf812c2b87)
+
+![image](https://github.com/user-attachments/assets/02eb9391-d002-4488-a0cf-fbd5a4d45526)
 
 * ←
 
