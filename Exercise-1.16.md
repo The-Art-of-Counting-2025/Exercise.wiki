@@ -1,13 +1,24 @@
 ![image](https://github.com/user-attachments/assets/7f863820-f9c4-45b7-a303-9f643e5e389d)
 
+### alt
+
+The _main diagonal_ of a Young diagram is the set of squares starting with the one at the top left and moving diagonally right and down.  So in Figure 1.5, the main diagonal of $\lambda$ consists of two squares.  Prove the following.
+
+(a) If $\lambda$ is self-conjugate as defined in the previous exercise, then $|\lambda| \equiv d (\mathop{\mathrm{mod}} 2)$ where $d$ is the length (number of squares) of the main diagonal.
+
+(b) Let $p_d(n)$ be the number of partitions of $n$ whose diagonal has length $d$.  Then
+```math
+p_d(n) = \sum_{m\geq 0} p(m, d)p(n-m-d^2, d).
+```
+
 ## 問題訳
 
 ヤング図形の主対角成分 (main diagonal) を、(English notation で) 最も左上の四角から始めて右下に向かって対角線を辿って通るタイルの集合とする。
 例として、Figure 1.5 (下記) では $\lambda$ の主対角成分はタイル $2$ 個からなる。次を示せ。
 
-(a) $\lambda$ が自己随伴 (i.e. $\lambda^t = \lambda$) ならば $|\lambda| \equiv d \mod 2$ である。ただし、 $d$ は主対角成分の長さ (= タイルの個数) である。
+(a) $\lambda$ が自己随伴 (i.e. $\lambda^t = \lambda$) ならば $|\lambda| \equiv d \mod 2$ である。ただし、 $d$ は主対角成分の長さ (= タイルの枚数) である。
 
-(b) $p_d(n)$ を主対角成分の長さが $d$ であるような $n$ の分割の数とする。このとき、
+(b) $p_d(n)$ をそのヤング図形の主対角成分の長さが $d$ であるような $n$ の分割の数とする。このとき、
 ```math
 p_d(n) = \sum_{m\geq 0} p(m, d)p(n-m-d^2, d).
 ```
