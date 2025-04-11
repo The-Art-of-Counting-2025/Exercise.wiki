@@ -20,5 +20,5 @@ p_d(n) = \sum_{m\geq 0} p(m, d)p(n-m-d^2, d).
 
 (b) $\lambda$ の主対角成分の長さが $d$ であるとき、縦横 $d$ 枚に敷き詰めたタイルが必ず $\lambda$ に含まれ、残りのタイルはこの $d\times d$ の正方形の右側と下側にのみ存在する。このうち右側のタイルが $m$ 枚であるとき、全体 $n$ 枚から正方形分 $d^2$ 枚と右側のタイル $m$ 枚分を除いた $n-m-d^2$ 枚が下側のタイルの枚数となる。右側と下側のタイルの置き方はそれぞれ大きさ $m$, $n-m-d^2$, 幅 $d$ のヤング図形状に限るので、合わせて $p(m, d)\cdot p(n-m-d^2, d)$ 通り。$m$ について和を取れば、与式を得る。
 
-![image](https://github.com/user-attachments/assets/f2aea8aa-6f06-4ac2-9e6c-93f0e7d1ef8e)
+![image](https://github.com/user-attachments/assets/65ccdb00-7155-4430-a26a-99eb6a670bf1)
 
