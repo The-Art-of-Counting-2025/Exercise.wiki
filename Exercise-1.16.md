@@ -1,6 +1,6 @@
 ![image](https://github.com/user-attachments/assets/7f863820-f9c4-45b7-a303-9f643e5e389d)
 
-### alt
+# Problem Statement
 
 The _main diagonal_ of a Young diagram is the set of squares starting with the one at the top left and moving diagonally right and down.  So in Figure 1.5, the main diagonal of $\lambda$ consists of two squares.  Prove the following.
 
@@ -11,10 +11,12 @@ The _main diagonal_ of a Young diagram is the set of squares starting with the o
 p_d(n) = \sum_{m\geq 0} p(m, d)p(n-m-d^2, d).
 ```
 
-## 問題訳
+![image](https://github.com/user-attachments/assets/be70f1b4-7994-4cc0-b7a7-36dec0a5e233)
+
+# 問題文訳
 
 ヤング図形の主対角成分 (main diagonal) を、(English notation で) 最も左上の四角から始めて右下に向かって対角線を辿って通るタイルの集合とする。
-例として、Figure 1.5 (下記) では $\lambda$ の主対角成分はタイル $2$ 個からなる。次を示せ。
+例として、Figure 1.5 では $\lambda$ の主対角成分はタイル $2$ 個からなる。次を示せ。
 
 (a) $\lambda$ が自己随伴 (i.e. $\lambda^t = \lambda$) ならば $|\lambda| \equiv d \mod 2$ である。ただし、 $d$ は主対角成分の長さ (= タイルの枚数) である。
 
@@ -23,9 +25,9 @@ p_d(n) = \sum_{m\geq 0} p(m, d)p(n-m-d^2, d).
 p_d(n) = \sum_{m\geq 0} p(m, d)p(n-m-d^2, d).
 ```
 
-![image](https://github.com/user-attachments/assets/be70f1b4-7994-4cc0-b7a7-36dec0a5e233)
+# Solution
 
-## 解答
+By yosswi414
 
 (a) 自己随伴なヤング図形は主対角線の両側の図形が同じなので、非対角成分のタイルの合計枚数は偶数となる。よって、主対角成分のタイルの枚数と全体のタイルの枚数の偶奇は一致する。
 
