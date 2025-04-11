@@ -4,4 +4,4 @@
 # Solution
 by physics
 
-漸化式 $S(n,k)=S(n-1,k-1)+kS(n-1,k)$ を利用する。
+初期条件 $S(0,k)=\delta_{k,0}$ 、漸化式 $S(n,k)=S(n-1,k-1)+kS(n-1,k)$ を利用する。
