@@ -15,7 +15,7 @@ p_d(n) = \sum_{m\geq 0} p(m, d)p(n-m-d^2, d).
 
 # 問題文訳
 
-ヤング図形の主対角成分 (main diagonal) を、(English notation で) 最も左上の四角から始めて右下に向かって対角線を辿って通るタイルの集合とする。
+ヤング図形の主対角成分を、(English notation で) 最も左上のタイルから右下に向かって対角線を辿って通るタイルの集合とする。
 例として、Figure 1.5 では $\lambda$ の主対角成分はタイル $2$ 個からなる。次を示せ。
 
 (a) $\lambda$ が自己随伴 (i.e. $\lambda^t = \lambda$) ならば $|\lambda| \equiv d \mod 2$ である。ただし、 $d$ は主対角成分の長さ (= タイルの枚数) である。
