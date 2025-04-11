@@ -34,7 +34,7 @@
 * [[Exercise 1.33|Exercise 1.33]]
 * [[Exercise 1.34|Exercise 1.34]]
 * [[Exercise 1.35|Exercise 1.35]]
-* [[Exercise 1.36|Exercise 1.36]]
+* [[Exercise 1.36|Exercise 1.36]] ★
 * [[Exercise 1.37|Exercise 1.37]]
 * [[Exercise 1.38|Exercise 1.38]]
 * [[Exercise 1.39|Exercise 1.39]]
