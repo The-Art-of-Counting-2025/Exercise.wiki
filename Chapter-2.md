@@ -29,7 +29,7 @@
 * [[Exercise 2.28|Exercise 2.28]]
 * [[Exercise 2.29|Exercise 2.29]]
 * [[Exercise 2.30|Exercise 2.30]]
-* [[Exercise 2.31|Exercise 2.31]]
+* [[Exercise 2.31|Exercise 2.31]] ☆
 * [[Exercise 2.32|Exercise 2.32]]
 * [[Exercise 2.33|Exercise 2.33]]
 * [[Exercise 2.34|Exercise 2.34]]
