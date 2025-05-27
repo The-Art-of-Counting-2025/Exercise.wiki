@@ -8,7 +8,7 @@ Consider the sequence 𝑐(𝑛, 0), . . . , 𝑐(𝑛, 𝑛) of signless Stirli
 
 ##Solution
 
-(a) 頂点集合を $V = \{(x, y) \mid x \geq 0, y \geq 0, x, y \in \mathbb{Z}\}$ とし，各 $(x, y) \in V$ について， $(x, y)$ から $(x+1, y)$ に $x$ 本， $(x, y)$ から $(x+1, y+1)$ に $1$ 本の有向辺を張ったグラフを考える．
+(a) 頂点集合を $V = \lbrace {(x, y) \mid x \geq 0, y \geq 0, x, y \in \mathbb{Z}\rbrace}$ とし，各 $(x, y) \in V$ について， $(x, y)$ から $(x+1, y)$ に $x$ 本， $(x, y)$ から $(x+1, y+1)$ に $1$ 本の有向辺を張ったグラフを考える．
 このとき，任意の $n, k$ で $c(n, k) = (n-1)c(n-1, k) + c(n-1, k-1)$ なので，任意の $n, k$ で $(0, i)$ から $(n, i+k)$ への有向パスの本数が $c(n, k)$ と一致する．
 よって，交わらないパス $P_1 \colon (0, 0) \to (n, k), P_2 \colon (0, 1) \to (n, k+1)$ の組 $(P_1, P_2)$ の個数は，LGV公式から，
  $c(n, k)^2 - c(n, k-1)c(n, k+1)$ に等しい．その個数は非負なので，log-concave性が成り立つ．
