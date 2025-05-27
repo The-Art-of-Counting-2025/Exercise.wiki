@@ -68,7 +68,7 @@ $v$ に対して、 $j\ldots 21$ が $v$ の部分列であるような最大の
 
 * (case Split) $|w _ j|\geq 2$ であるとき、 $w _ j$ から $j$ を切り離して得られる長さ $k+1$ の連結を $f(d)$ とする。 $f(d)$ において、 $|w _ j|=1$ である。
 
-* (case Merge) $|w _ j|=1$ であるとき、　$w _ j$ と $w _ {j+1}$ を連結して得られる長さ $k-1$ の連結を $f(d)$ とする。 $f(d)$ において、 $|w _ j|\geq 2$ である。
+* (case Merge) $|w _ j|=1$ であるとき、 $w _ j$ と $w _ {j+1}$ を連結して得られる長さ $k-1$ の連結を $f(d)$ とする。 $f(d)$ において、 $|w _ j|\geq 2$ である。
 
 $d$ と $f(d)$ は、 $k$ の偶奇が異なるから、 $f$ は sign-alternating 。以上によって、 $f$ が involution であることも明らか。つまり $f$ は sign-alternating involution である。
 
