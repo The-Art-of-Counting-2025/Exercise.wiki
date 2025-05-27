@@ -9,6 +9,6 @@ D(n)
 &= n! \left(\sum_{i = 0}^{n-1} \frac{(-1)^i}{i!} + \frac{(-1)^n}{n!} \right)\\
 &= n! \sum_{i = 0}^{n-1} \frac{(-1)^i}{i!} + (-1)^n\\
 &= n\cdot (n-1)! \sum_{i = 0}^{n-1} \frac{(-1)^i}{i!}  + (-1)^n\\
-&= nD(n) + (-1)^n.
+&= nD(n-1) + (-1)^n.
 \end{aligned}
 ```
