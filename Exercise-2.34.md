@@ -6,7 +6,7 @@
 # Solution
 by yosswi414
 
-まず、$K_{m,n}$ のラプラシアンは
+まず、 $K_{m,n}$ のラプラシアンは
 ```math
 L(K_{m,n}) = \begin{pmatrix}
 nI_m & -J_{m,n} \\
