@@ -32,7 +32,7 @@ Hint : $w _ 1\ {\tiny\text{shuffle}}\ \cdots \ {\tiny\text{shuffle}}\ w _ k$ に
 
 $v$ 内における $j$ と $j+1$ の位置関係を使って、 merge/split を行い、異なる符号をもつ shuffle として再度 $v$ が現れる場合を見つけよ。
 
-## Solution
+## Solution (Hint の通りにやる)
 
 順列 $v\neq n\ldots 21$ を固定する。
 
@@ -55,6 +55,24 @@ $f$ が involution であることを示す。
 よって、 $f(f(d))$ としたとき片方の $f$ は case Split であってもう一方は case Merge であり、よって $f(f(d))=d$ 。
 
 つまり $f$ は sign-alternating involution である。 sign-alternating involution の存在により、与式において $v\neq n\ldots 21$ なる $v$ の係数は $0$ である。
+
+最後に、 $(n\ldots 21)$ が shuffle で生成されるには、すべての $i$ で $|w _ i|=1$ でなければならず、従って係数は $(-1)^n$ である。
+
+## Solution (j の取り方を変える)
+
+順列 $v\neq n\ldots 21$ を固定する。
+
+連結 $w _ 1\cdot w _ 2\cdot\ldots\cdot w _ k$ であって $v\in w _ 1\ {\tiny\text{shuffle}}\ \ldots\ {\tiny\text{shuffle}}\ w _ k$ なるもの全体を定義域および値域 $D$ とする写像 $f:D\mapsto D$ を定義する。
+
+$v$ に対して、 $j\ldots 21$ が $v$ の部分列であるような最大の $j$ をとる。 $|w _ 1|=\ldots =|w _ {j-1}| = 1$ である。 $d=(w _ i,\ldots ,w _ k)\in D$ について、 $f(d)$ を次の手順で決める。
+
+* (case Split) $|w _ j|\geq 2$ であるとき、 $w _ j$ から $j$ を切り離して得られる長さ $k+1$ の連結を $f(d)$ とする。 $f(d)$ において、 $|w _ j|=1$ である。
+
+* (case Merge) $|w _ j|=1$ であるとき、　$w _ j$ と $w _ {j+1}$ を連結して得られる長さ $k-1$ の連結を $f(d)$ とする。 $f(d)$ において、 $|w _ j|\geq 2$ である。
+
+$d$ と $f(d)$ は、 $k$ の偶奇が異なるから、 $f$ は sign-alternating 。以上によって、 $f$ が involution であることも明らか。つまり $f$ は sign-alternating involution である。
+
+sign-alternating involution が構成されたので、与式において $v\neq n\ldots 21$ なる $v$ の係数は $0$ である。
 
 最後に、 $(n\ldots 21)$ が shuffle で生成されるには、すべての $i$ で $|w _ i|=1$ でなければならず、従って係数は $(-1)^n$ である。
 
