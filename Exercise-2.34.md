@@ -42,3 +42,54 @@ nI_{m-1} & -J_{m-1,n-1} & {\mathbf{0}_{m-1}} \\
 ```
 
 (けいさんちゅう)
+
+
+---
+
+by えすびて
+
+行列式の導出までは yosswi414 さんの解答と同様
+
+[ブロック行列の行列式に対する公式](https://manabitimes.jp/math/1203) より
+
+
+```math
+\begin{vmatrix}
+nI_{m-1} & -J_{m-1,n} \\
+-J_{n,m-1} & mI_n \\
+\end{vmatrix}
+= \begin{vmatrix}
+nI_{m-1}  \\
+\end{vmatrix}
+ \begin{vmatrix}
+mI_n -  J_{n,m-1}(nI_{m-1})^{-1} J_{m-1,n} \\
+\end{vmatrix} 
+= n^{m-1} \begin{vmatrix}
+mI_n - \frac{m-1}{n} \mathbb{v} \mathbb{v}^t\\
+\end{vmatrix} 
+```
+
+ただし、 $\mathbb{v}$ はすべての要素が1のn次元ベクトル
+
+ここで、[Matrix determinant lemma](https://en.wikipedia.org/wiki/Matrix_determinant_lemma) より
+
+
+```math
+ \begin{vmatrix}
+mI_n - \frac{m-1}{n} \mathbb{v} \mathbb{v}^t\\
+\end{vmatrix} = (1-\frac{m-1}{nm} \mathbb{v}^t \mathbb{v}  )  \begin{vmatrix}
+mI_n \\
+\end{vmatrix}= (1-\frac{m-1}{m}  )  \begin{vmatrix}
+mI_n \\
+\end{vmatrix}
+= (1-\frac{m-1}{m} )  \begin{vmatrix}
+mI_n \\
+\end{vmatrix}
+= m^{n-1}
+```
+
+より、
+
+```math
+\# \mathscr{ST}(G) = n^{m-1}   m^{n-1}
+```
