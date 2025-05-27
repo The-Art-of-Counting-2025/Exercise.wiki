@@ -28,3 +28,5 @@ $$\displaystyle \det QR = \sum _ {\pi\in P(([n],m))} \sum _ {\tau\in P(n)}\mathr
 よって ( $\prod _ i r _ {\pi _ i,i}$ は $\tau$ によらないので)
 
 $$\displaystyle \det QR = \sum _ {\pi\in P(([n],m))} \left( \det Q _ {\bullet,\pi} \right)\prod _ i r _ {\pi _ i,i}$$
+
+(iii) つまり、まったく同じ列がある。列基本変形で全部 0 の行ができるので、 $\pi$ に同じ要素が 2 個以上含まれるなら $\det Q _ {\bullet,\pi}=0$ である。
