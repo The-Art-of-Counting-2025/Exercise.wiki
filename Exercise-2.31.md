@@ -25,6 +25,6 @@ $$\displaystyle \det QR = \sum _ {\tau\in P(n)}\mathrm{sgn}(\tau)\sum _ {\pi\in 
 
 $$\displaystyle \det QR = \sum _ {\pi\in P(([n],m))} \sum _ {\tau\in P(n)}\mathrm{sgn}(\tau) \prod _ i q _ {\tau _ i,\pi _ i}\prod _ i r _ {\pi _ i,i}$$
 
-よって
+よって ( $\prod _ i r _ {\pi _ i,i}$ は $\tau$ によらないので)
 
 $$\displaystyle \det QR = \sum _ {\pi\in P(([n],m))} \left( \det Q _ {\bullet,\pi} \right)\prod _ i r _ {\pi _ i,i}$$
