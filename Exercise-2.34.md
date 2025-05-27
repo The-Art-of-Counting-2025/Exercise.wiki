@@ -21,3 +21,24 @@ nI_{m-1} & -J_{m-1,n} \\
 \end{vmatrix}
 ```
 を計算すればよい。
+
+```math
+\begin{vmatrix}
+nI_{m-1} & -J_{m-1,n} \\
+-J_{n,m-1} & mI_n \\
+\end{vmatrix}
+\to
+\begin{vmatrix}
+nI_{m-1} & -J_{m-1,n} \\
+-J_{n-1,m-1} & mI_{n-1,n} \\
+{\mathbf{0}_{m-1}}^T & {\mathbf{1}_n}^T \\
+\end{vmatrix}
+\to
+\begin{vmatrix}
+nI_{m-1} & -J_{m-1,n-1} & {\mathbf{0}_{m-1}} \\
+-J_{n-1,m-1} & mI_{n-1} & \mathbf{1}_{n-1} \\
+{\mathbf{0}_{m-1}}^T & {\mathbf{1}_{n-1}}^T & n \\
+\end{vmatrix}
+```
+
+(けいさんちゅう)
