@@ -15,5 +15,13 @@ L(K_{m,n}) = \begin{pmatrix}
 ```
 である。 行列木定理 (Theorem 2.6.4) より、
 ```math
-\# \mathscr{ST}(G) = \mathscr{l}_{\hat{i},\hat{j}}
+\# \mathscr{ST}(G) = \mathscr{l}_{\hat{i},\hat{j}} \quad (\forall i,j)
 ```
+なので、
+```math
+\# \mathscr{ST}(G) = \mathscr{l}_{\hat{1},\hat{1}} = \begin{vmatrix}
+-nI_{m-1} & -J_{m-1,n} \\
+-J_{n,m-1} & -mI_n \\
+\end{vmatrix}
+```
+を計算すればよい。
