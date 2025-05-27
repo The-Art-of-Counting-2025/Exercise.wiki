@@ -78,4 +78,4 @@ sign-alternating involution が構成されたので、与式において $v\neq
 
 ![image](https://github.com/user-attachments/assets/bb293072-31ce-4644-bfeb-2a2d4945d5e9)
 
-by Nachia (thanks leaf1415)
+by Nachia (thanks to leaf1415)
