@@ -69,7 +69,7 @@ mI_n - \frac{m-1}{n} \mathbb{v} \mathbb{v}^t\\
 \end{vmatrix} 
 ```
 
-ただし、 $\mathbb{v}$ はすべての要素が1のn次元ベクトル
+ただし、 $\mathbb{v}$ はすべての要素が $1$ の $n$ 次元ベクトル
 
 ここで、[Matrix determinant lemma](https://en.wikipedia.org/wiki/Matrix_determinant_lemma) より
 
@@ -88,7 +88,7 @@ mI_n \\
 = m^{n-1}
 ```
 
-より、
+よって、
 
 ```math
 \# \mathscr{ST}(G) = n^{m-1}   m^{n-1}
