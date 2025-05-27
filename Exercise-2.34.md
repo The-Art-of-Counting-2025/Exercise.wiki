@@ -23,25 +23,54 @@ nI_{m-1} & -J_{m-1,n} \\
 を計算すればよい。
 
 ```math
+\begin{eqnarray*}
+
 \begin{vmatrix}
 nI_{m-1} & -J_{m-1,n} \\
 -J_{n,m-1} & mI_n \\
 \end{vmatrix}
-\to
+&=
 \begin{vmatrix}
-nI_{m-1} & -J_{m-1,n} \\
--J_{n-1,m-1} & mI_{n-1,n} \\
-{\mathbf{0}_{m-1}}^T & {\mathbf{1}_n}^T \\
-\end{vmatrix}
-\to
+nI_{m-1} & -J_{m-1,n} & -1 \\
+-J_{n-1,m-1} & mI_{n-1} & 0 \\
+0 & 1 & 1 \\
+\end{vmatrix} \\
+&=
 \begin{vmatrix}
-nI_{m-1} & -J_{m-1,n-1} & {\mathbf{0}_{m-1}} \\
--J_{n-1,m-1} & mI_{n-1} & \mathbf{1}_{n-1} \\
-{\mathbf{0}_{m-1}}^T & {\mathbf{1}_{n-1}}^T & n \\
-\end{vmatrix}
-```
+nI_{m-1} & O_{m-1,n} & 0 \\
+-J_{n-1,m-1} & mI_{n-1} & 0 \\
+0 & 1 & 1 \\
+\end{vmatrix} \\
+&=
+\begin{vmatrix}
+nI_{m-1} & O_{m-1,n} & 0 \\
+-J_{n-1,m-1} & mI_{n-1} & 0 \\
+0 & 0 & 1 \\
+\end{vmatrix} \\
+&=
+\begin{vmatrix}
+nI_{m-1} & O_{m-1,n} & n \\
+-J_{n-1,m-1} & mI_{n-1} & 1 \\
+0 & 0 & 1 \\
+\end{vmatrix} \\
+&=
+\begin{vmatrix}
+nI_{m-1} & O_{m-1,n} & 0 \\
+-J_{n-1,m-1} & mI_{n-1} & 1 \\
+0 & 0 & 1 \\
+\end{vmatrix} \\
+&=
+\begin{vmatrix}
+nI_{m-1} & O_{m-1,n} & 0 \\
+O_{n-1,m-1} & mI_{n-1} & 1 \\
+0 & 0 & 1 \\
+\end{vmatrix} \\
+&=
+n^{m-1}m^{n-1}
 
-(けいさんちゅう)
+
+\end{eqnarray*}
+```
 
 
 ---
