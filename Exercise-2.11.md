@@ -1,9 +1,9 @@
-Statement
+## Statement
 
 途中まで
 
 $S\cup T=\emptyset$ として、順列 $\pi\in P(S)$ と $\sigma \in P(T)$ を考える。
-$\pi$ と $\sigma$ の shuffle を次で定義：
+$\pi$ と $\sigma$ の shuffle (変な記号のやつ) を次で定義：
 
 $\pi\ {\tiny\text{shuffle}}\ \sigma=\lbrace \tau\in P(S\uplus T)\mid\pi \text{ and }\sigma\text{ は }\tau\text{ の部分列 }\rbrace$
 
@@ -12,5 +12,15 @@ $\pi\ {\tiny\text{shuffle}}\ \sigma=\lbrace \tau\in P(S\uplus T)\mid\pi \text{ a
 順列の線形結合を、それらがベクトルであるのと同様にしてとる。例えば
 
 $6(3124)-7(3241)-9(3124)+(3241)=-3(3124)-6(3241)$
+
+そして、順列の集合は、その要素の係数をすべて $1$ として総和をとったものを表す。すると、次のように書く：
+
+$31\ {\tiny\text{shuffle}}\ 24=3124+3214+3241+2314+2341+2431$
+
+そしてこのとき、 $31\ {\tiny\text{shuffle}}\ 24$ が集合を表すか和を表すのかは、文脈で区別するとする。
+
+次式を証明せよ：
+
+![image](https://github.com/user-attachments/assets/c6ab7fa5-6ec9-4d74-b6c4-543edb8d9a04)
 
 
