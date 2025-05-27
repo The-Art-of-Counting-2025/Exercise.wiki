@@ -82,7 +82,7 @@ mI_n \\
 \end{vmatrix}= (1-\frac{m-1}{m}  )  \begin{vmatrix}
 mI_n \\
 \end{vmatrix}
-= (1-\frac{m-1}{m} )  \begin{vmatrix}
+= \frac{1}{m}   \begin{vmatrix}
 mI_n \\
 \end{vmatrix}
 = m^{n-1}
