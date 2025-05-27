@@ -13,11 +13,7 @@ nI_m & -J_{m,n} \\
 -J_{n,m} & mI_n \\
 \end{pmatrix}
 ```
-である。 行列木定理 (Theorem 2.6.4) より、
-```math
-\# \mathscr{ST}(G) = \mathscr{l}_{\hat{i},\hat{j}} \quad (\forall i,j)
-```
-なので、
+である。 行列木定理 (Theorem 2.6.4) より $`\# \mathscr{ST}(G) = \mathscr{l}_{\hat{i},\hat{j}} \ (\forall i,j\in[m+n])`$ なので、
 ```math
 \# \mathscr{ST}(G) = \mathscr{l}_{\hat{1},\hat{1}} = \begin{vmatrix}
 nI_{m-1} & -J_{m-1,n} \\
