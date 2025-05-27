@@ -5,7 +5,7 @@
 
 ## Solution (一部)
 
-### (b)
+### (b) by Nachia
 
 (i) $\mathrm{rank}\ QR \leq \mathrm{rank}\ Q\leq\min\lbrace n,m \rbrace = n\lt m$ より、 $\det QR = 0$
 
