@@ -32,3 +32,29 @@ Hint : $w _ 1\ {\tiny\text{shuffle}}\ \cdots \ {\tiny\text{shuffle}}\ w _ k$ に
 
 $v$ 内における $j$ と $j+1$ の位置関係を使って、 merge/split を行い、異なる符号をもつ shuffle として再度 $v$ が現れる場合を見つけよ。
 
+## Solution
+
+順列 $v\neq n\ldots 21$ を固定する。
+
+連結 $w _ 1\cdot w _ 2\cdot\ldots\cdot w _ k$ であって $v\in w _ 1\ {\tiny\text{shuffle}}\ \ldots\ {\tiny\text{shuffle}}\ w _ k$ なるもの全体を定義域および値域 $D$ とする写像 $f:D\mapsto D$ を定義する。
+
+$d=(w _ i,\ldots ,w _ k)\in D$ について、 まず Hint の通りに $j$ をとる。このとき $f(d)$ を次の手順で決める。
+
+* (case Split) $j=0$ または $j+1$ が $j$ よりも前に現れるならば、 $|w _ {j+1}|\geq 2$ である（なぜなら、 (ii) は $j+1$ について満たされている）。 $w _ {j+1}$ から $j+1$ を切り離して得られる長さ $k+1$ の連結を $f(d)$ とする。
+
+* (case Merge) $j+1$ が $j$ よりも後に現れるならば、　$w _ j$ と $w _ {j+1}$ を連結して得られる長さ $k-1$ の連結を $f(d)$ とする。
+
+$d$ と $f(d)$ は、 $k$ の偶奇が異なるから、 $f$ は sign-alternating 。
+
+$f$ が involution であることを示す。
+
+* $j=1$ かつ case Merge の後、 $f(d)$ において $j=0$ となる。 ($|w _ 1| \geq 2$)
+* $j\geq 2$ かつ case Merge の後、 $f(d)$ において $j+1$ は $j$ よりも前に現われ、 case Split の条件を満たす。なぜなら、 $f(d)$ において $(j+1)j\ldots 21$ が部分列であるから。
+* case Split の後、 $f(d)$ において $j+1$ は $j$ の後に現れる。なぜなら、 $j$ は $1$ だけ増加する。
+
+よって、 $f(f(d))$ としたとき片方の $f$ は case Split であってもう一方は case Merge であり、よって $f(f(d))=d$ 。
+
+つまり $f$ は sign-alternating involution である。 sign-alternating involution の存在により、与式において $v\neq n\ldots 21$ なる $v$ の係数は $0$ である。
+
+最後に、 $(n\ldots 21)$ が shuffle で生成されるには、すべての $i$ で $|w _ i|=1$ でなければならず、従って係数は $(-1)^n$ である。
+
