@@ -59,13 +59,13 @@ nI_{m-1} & -J_{m-1,n} \\
 -J_{n,m-1} & mI_n \\
 \end{vmatrix}
 = \begin{vmatrix}
-nI_{m-1}  \\
+nI_{m-1}  
 \end{vmatrix}
  \begin{vmatrix}
-mI_n -  J_{n,m-1}(nI_{m-1})^{-1} J_{m-1,n} \\
+mI_n -  J_{n,m-1}(nI_{m-1})^{-1} J_{m-1,n} 
 \end{vmatrix} 
 = n^{m-1} \begin{vmatrix}
-mI_n - \frac{m-1}{n} \mathbb{v} \mathbb{v}^t\\
+mI_n - \frac{m-1}{n} \mathbb{v} \mathbb{v}^t
 \end{vmatrix} 
 ```
 
@@ -76,14 +76,14 @@ mI_n - \frac{m-1}{n} \mathbb{v} \mathbb{v}^t\\
 
 ```math
  \begin{vmatrix}
-mI_n - \frac{m-1}{n} \mathbb{v} \mathbb{v}^t\\
+mI_n - \frac{m-1}{n} \mathbb{v} \mathbb{v}^t
 \end{vmatrix} = (1-\frac{m-1}{nm} \mathbb{v}^t \mathbb{v}  )  \begin{vmatrix}
-mI_n \\
+mI_n 
 \end{vmatrix}= (1-\frac{m-1}{m}  )  \begin{vmatrix}
-mI_n \\
+mI_n 
 \end{vmatrix}
 = \frac{1}{m}   \begin{vmatrix}
-mI_n \\
+mI_n 
 \end{vmatrix}
 = m^{n-1}
 ```
