@@ -23,4 +23,6 @@ $31\ {\tiny\text{shuffle}}\ 24=3124+3214+3241+2314+2341+2431$
 
 ![image](https://github.com/user-attachments/assets/c6ab7fa5-6ec9-4d74-b6c4-543edb8d9a04)
 
+ここで、総和は $w _ 1\cdot w _ 2\cdot\ldots\cdot w _ k =12\ldots n$ なる連結全体をわたるものとする。例えば、 $n=3$ のとき、連結全体は $123=1\cdot 2\cdot 3=1\cdot 23=12\cdot 3=123$ である。
+
 
