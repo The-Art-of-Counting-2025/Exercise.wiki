@@ -36,7 +36,8 @@ g(x):=\sum_{k \ge 1} F_{-k} x^k &= \sum_{k \ge 1} (-1)^{k+1} F_{k} x^k \\
 
 * Theorem 3.9.1 を用いた導出
 
-$f(x)$ に対してTheorem 3.9.1を適用すると $p(x)=x$, $q(x)=1-x-x^2$, $d=2$ である。よって
+$f(x)$ は $p(x):=x$ と $q(x):=1-x-x^2$ を用いて $f(x)=\frac{p(x)}{q(x)}$ とあらわせる。
+よって Theorem 3.9.1を適用すると
 
 ```math
 \begin{eqnarray*}
