@@ -15,14 +15,14 @@ P(C_n; t) = P(L_n; t) - P(C_{n-1}; t) = t(t-1)^{n-1} - P(C_{n-1}; t)．
 帰納法の仮定より，
 ```math
 \begin{aligned}
-(C_n; t) &= t(t-1)^{n-1} - P(C_{n-1}; t) \\
+P(C_n; t) &= t(t-1)^{n-1} - P(C_{n-1}; t) \\
 &= t(t-1)^{n-1} - ((t-1)^{n-1} + (-1)^{n-1}(t-1))\\
 &= (t-1)^n + (-1)^n(t-1).\\
 \end{aligned}
 ```
 
 (NBC)
-辺をtotal orderの昇順に $e_1, e_2, \ldots, e_n$ とすると，唯一のbroken circuitは $\{e_2, \ldots, e_n\}$ ．
+辺をtotal orderの昇順に $e_1, e_2, \ldots, e_n$ とすると，唯一のbroken circuitは $\lbrace e_2, \ldots, e_n\rbrace$ ．
 よって，
 ```math
 \mathrm{nbc}_k(C_n) =
