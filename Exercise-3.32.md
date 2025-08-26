@@ -36,12 +36,13 @@ g(x):=\sum_{k \ge 1} F_{-k} x^k &= \sum_{k \ge 1} (-1)^{k+1} F_{k} x^k \\
 
 * Theorem 3.9.1 を用いた導出
 
-$f(x)$ は $p(x):=x$ と $q(x):=1-x-x^2$ を用いて $f(x)=\frac{p(x)}{q(x)}$ とあらわせる。
+$f(x)$ は $p(x):=x$ と $q(x):=1-x-x^2$ を用いて $f(x)=\frac{p(x)}{q(x)}$ とあらわせる。この時、 $\deg(p)\le\deg(q)=2$ である。
 よって Theorem 3.9.1を適用すると
 
 ```math
 \begin{eqnarray*}
-g(x) &= -f(1/x) \\
+g(x) &= -f(\frac{1}{x}) \\
+&= -\frac{x^2p(\frac{1}{x})}{x^2q(\frac{1}{x})} \\
 &= -\frac{x^2\frac{1}{x}}{x^2(1-\frac{1}{x}-\frac{1}{x^2})} \\
 &= -\frac{x}{x^2-x-1} \\
 &= \frac{x}{1+x-x^2} \\
