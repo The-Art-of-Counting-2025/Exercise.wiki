@@ -21,11 +21,30 @@ $F_{-k-1}=F_{-k+1}-F_{-k}=(-1)^{k-2}F_{k-1}+(-1)^{k-2}F_{k}=(-1)^{k}F_{k+1}$
 
 * (a) を用いた導出
 
-$F_0=0$に注意すると
+$n \ge 0$ に対する $F_n$ の母関数は $f(x)=\frac{x}{1-x-x^2}$ である。
+
+$n \lt 0$  に対する $F_n$ の母関数 $g(x)$ は、$F_0=0$に注意すると
 
 ```math
 \begin{eqnarray*}
 g(x):=\sum_{k \ge 1} F_{-k} x^k &= \sum_{k \ge 1} (-1)^{k+1} F_{k} x^k \\
-&=-\sum_{k \ge 0} (-1)^{k+1} F_{k} (-x)^{k} \\
+&=-\sum_{k \ge 0} F_{k} (-x)^{k} \\
+&=-f(-x) \\
+&=\frac{x}{1+x-x^2} \\
 \end{eqnarray*}
 ```
+
+* Theorem 3.9.1 を用いた導出
+
+$f(x)$ に対してTheorem 3.9.1を適用すると $p(x)=x$, $q(x)=1-x-x^2$, $d=2$ である。よって
+
+```math
+\begin{eqnarray*}
+g(x) &= -f(1/x) \\
+&= -\frac{x^2\frac{1}{x}}{x^2(1-\frac{1}{x}-\frac{1}{x^2})} \\
+&= -\frac{x}{x^2-x-1} \\
+&= \frac{x}{1+x-x^2} \\
+\end{eqnarray*}
+```
+
+となり、上で求めた結果と一致する
