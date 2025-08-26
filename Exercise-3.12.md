@@ -50,7 +50,11 @@ $f(x)=1+x$ とする。
 
 $$ f'(x)= 2g(x)g'(x)$$
 
+両辺に $g(x)$ を掛けて
+
 $$ f'(x)g(x)= 2g(x)^2g'(x)$$
+
+$f(x)=g(x)^2$ で代入して
 
 $$ f'(x)g(x)= 2f(x)g'(x)$$
 
@@ -73,3 +77,34 @@ $$ g _ {k+1}= \frac{\frac{1}{2}-k}{k+1}\binom{1/2}{k}$$
 $$ g _ {k+1}= \binom{1/2}{k+1}$$
 
 よって題意成立。
+
+### (c)
+
+まず $(e^x)^2=e^{2x}$ を示す。
+
+$$\lbrack x^n\rbrack (e^x)^2=\sum _ {k=0}^{n}\frac{1}{k!}\frac{1}{(n-k)!}=\sum _ {k=0}^{n}\frac{1}{n!}\binom{n}{k}=\frac{2^n}{n!}=\lbrack x^n\rbrack e^{2x}$$
+
+$(e^x)^2=e^{2x}$ の $x$ を $x/2$ で置き換えることにより、 $(e^{x/2})^2=e^{x}$ である。従って、
+
+$$(e^{x})^{1/2}=e^{x/2}=\sum _ {k\geq 0}\frac{x^k}{2^kk!}$$
+
+### (d)-(a)
+
+次数の条件は自明。 $\mathrm{mdeg}=0$ のときは $f'(x)=mg(x)^{m-1}g'(x)$ によって漸化式を得る。
+
+### (d)-(b)
+
+$$ \lbrack x^k\rbrack \frac{1}{m}f'(x)g(x)= \lbrack x^k\rbrack f(x)g'(x)$$
+
+より同様にすれば
+
+$$ g _ {k+1}= \binom{1/m}{k+1}$$
+
+を得る。
+
+### (d)-(c)
+
+二項定理を繰り返し用いれば $(e^x)^m=e^{mx}$ を示すことができるので、
+
+
+$$(e^{x})^{1/m}= e^{x/m}=\sum _ {k\geq 0}\frac{x^k}{m^kk!}$$
