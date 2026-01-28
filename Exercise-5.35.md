@@ -12,11 +12,11 @@ $\hat{0}$ から $x$ への極大鎖の長さに関する帰納法で示す．
 
 まず，メビウス関数の定義より，
 ```math
-\mu(x) = \sum_{y < x} \mu(y) = \sum_{\substack{y < x,\\ y \leq r}} \mu(y) + \sum_{\substack{y < x,\\ y \not\leq r}} \mu(y).
+\mu(x) = - \sum_{y < x} \mu(y) = - \sum_{\substack{y < x,\\ y \leq r}} \mu(y) - \sum_{\substack{y < x,\\ y \not\leq r}} \mu(y).
 ```
 第二項は帰納法の仮定より $0$ なので，
 ```math
-\mu(x) = \sum_{\substack{y < x,\\ y \leq r}} \mu(y) = \sum_{y \leq (x \land r)} \mu(y).
+\mu(x) = \sum_{\substack{y < x,\\ y \leq r}} \mu(y) = - \sum_{y \leq (x \land r)} \mu(y).
 ```
 ここで， $x \land r \neq \hat{0}$ である．
 なぜなら， $x \not\leq r$ なので $x$ は $\hat{0}$ でもatomではないが，
