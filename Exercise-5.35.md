@@ -33,3 +33,10 @@ $x$ がatomではないので， $a \leq x$ となるatom $a$ が存在して，
 よって，メビウス関数の定義より 
 $\sum_{y \leq (x \land r)} \mu(y) = 0$ であるから，所望の結果 $\mu(x) = 0$ を得る.
 
+(b)
+Crosscut Theoremにおいて crosscut $K$ として $n$ のすべての素因数からなる集合をとると，
+```math
+\mu(\hat{1}) = \sum_{\substack{\bigvee B = \hat{1},\\ \bigwedge B = \hat{0}}} (-1)^{\#B}.
+```
+$\bigvee B = \hat{1}$ かつ $\bigwedge B = \hat{0}}$ 
+
