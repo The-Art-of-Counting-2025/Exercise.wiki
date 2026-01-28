@@ -38,5 +38,5 @@ Crosscut Theoremにおいて crosscut $K$ として $n$ のすべての素因数
 ```math
 \mu(\hat{1}) = \sum_{\substack{\bigvee B = \hat{1},\\ \bigwedge B = \hat{0}}} (-1)^{\#B}.
 ```
-$\bigvee B = \hat{1}$ かつ $\bigwedge B = \hat{0}}$ 
+$\bigvee B = \hat{1}$ かつ $\bigwedge B = \hat{0}$ 
 
