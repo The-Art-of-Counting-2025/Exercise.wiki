@@ -26,7 +26,7 @@ $[x] ∧ [y] = [x ∧ y]$ for all $[x], [y] ≠ [\hat{1}]$.
   $[x ∨ y]\leq [z]$ を満たさない upper bound $[z]$ が存在すると仮定すると、 $[x ∨ y],[z]\neq [\hat{1}]$ より $x ∨ y \leq z$ を満たさずかつ $z$ は $x,y$ の upper bound となり、 $x ∨ y$ の性質に矛盾する。よって、 $[x] ∨ [y] = [x ∨ y]$ である。
 
 
-## Solution (b) $[x] ∧ [y] = [x ∧ y]$ for all $[x], [y] ≠ [\hat{1}]$.
+## Solution (a) $[x] ∧ [y] = [x ∧ y]$ for all $[x], [y] ≠ [\hat{1}]$.
 
 * $[x ∧ y] \leq [x]$
 * $[x ∧ y] \leq [y]$
@@ -34,4 +34,8 @@ $[x] ∧ [y] = [x ∧ y]$ for all $[x], [y] ≠ [\hat{1}]$.
 
 を確かめればよいが、 $[x], [y] ≠ [\hat{1}]$ (よって $[x ∧ y] \neq [\hat{1}]$ ) なので、 $[\hat{1}]$ が現れず、関わる同値類はすべて 1 元集合。よってすべて $[]$ を外しても同値である。それで証明できる。
 
+## Solution (b)
 
+$P=\lbrace \hat{0}, c, d, \hat{1} \rbrace$ とし、 $c,d$ 間には関係 $\leq$ がないとする。これは $B _ 2$ と同型な Lattice である。
+
+$[d] ∧ [c] = [d] ∧ [\hat{1}] = [d]$ であるが、 $d ∧ c = \hat{0}$ であるから、 $[d] ∧ [c] = [d ∧ c]$ が成立しない。
