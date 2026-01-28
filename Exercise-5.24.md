@@ -11,8 +11,5 @@
 また、全ての約数 $d$ について $1/d,2/d,\dots,d/d$ のうち既約分数であるもの (総数は $\phi(d)$ 個) を考えて分母分子を共に $n/d$ 倍(これは整数である)することを考えると、それらが全て $n$ 個の分数の中に含まれることが分かる。  
 以上より、 double counting 論法が成立し証明が完了した。 (こんなんでいいのか?)
 
-(b) [メビウス反転](https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%93%E3%82%A6%E3%82%B9%E3%81%AE%E5%8F%8D%E8%BB%A2%E5%85%AC%E5%BC%8F)を利用する。古典的な反転公式を利用すると  
-$\displaystyle n = \sum_{d|n} \phi(d)$  
-が成り立つ時
-$\displaystyle \phi(n) = \sum_{d|n} \mu(d)\frac{n}{d}$  
-が成り立つ。
+(b) [メビウス反転](https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%93%E3%82%A6%E3%82%B9%E3%81%AE%E5%8F%8D%E8%BB%A2%E5%85%AC%E5%BC%8F)を利用する。  
+古典的な反転公式を利用すると $n = \sum_{d|n} \phi(d)$ が成り立つ時 $\phi(n) = \sum_{d|n} \mu(d)\frac{n}{d}$ が成り立つ。
