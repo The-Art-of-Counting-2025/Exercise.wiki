@@ -13,3 +13,4 @@ Prove Proposition 5.1.1.
 * $D_n$ は $n$ の約数全体からなる poset であり、 $d_1, d_2 \in D_n$ に対して $d_1 \leq d_2 \iff d_1 \mid d_2$ である。この定義から明らかに $\hat{0}=1, \hat{1}=n$ である
 * $\Pi_n$ は $n$ の分割全体からなる poset であり、 $p_1, p_2 \in \Pi_n$ に対して $p_1 \leq p_2 \iff \forall p' \in p_1,\ \exists p'' \in p_2 \text{ such that } p' \subseteq p''$  である。この定義から明らかに $\hat{0}={1/2/.../n}, \hat{1}=[n]$ である
 * $Y$ は整数のパーティション全体の集合からなる poset であり、 $y_1, y_2 \in Y$ に対して $y_1$ が $y_2$ の (対応するヤング図形の) containment である時 $y_1 \leq y_2$ である。本書では 0 に対応するパーティションを $\phi$ として定義しているため、 $\hat{0} = \phi$ であり、また任意のパーティションに対するヤング図形にはcontainment となるヤング図形が存在するため $\hat{1}$ は存在しない
+* $\mathfrak{S}$ は順列全体からなるposet であり、 $s_1, s_2 \in \mathfrak{S}$ に対して $s_1$ が $s_2$ のパターンである時 $s_1 \leq s_2$ である。よって $\hat{0} = \phi$ である。また、任意の順列に対して、その順列をパターンとして持たない順列が存在するため、$\hat{1}$ は存在しない
