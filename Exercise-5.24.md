@@ -14,3 +14,5 @@
 (b) [メビウス反転](https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%93%E3%82%A6%E3%82%B9%E3%81%AE%E5%8F%8D%E8%BB%A2%E5%85%AC%E5%BC%8F)を利用する。  
 古典的な反転公式を利用すると $n = \sum_{d|n} \phi(d)$ が成り立つ時 $\phi(n) = \sum_{d|n} \mu(d)\frac{n}{d}$ が成り立つ。  
 $\mu(d)$ は square-free な $d$ に対して素因数が奇数個なら $-1$ 、偶数個なら $1$ である。  
+あとは $\sum_{d|n} \mu(d)\frac{n}{d} = n \prod_{p|n} (1 - \frac{1}{p})$ を示せばよい。  
+
