@@ -4,4 +4,7 @@
 <img width="837" height="193" alt="image" src="https://github.com/user-attachments/assets/eb076c3a-0b9c-4e92-87df-47e0537cc483" />
 
 # Solution
-物理好き
+
+(a) Hint 通り、 $1/n,2/n,\dots,n/n$ の中に、全ての $d | n$ について分母が $d$ である要素の数が $\phi(d)$ 個あることを示す。
+
+(b)
