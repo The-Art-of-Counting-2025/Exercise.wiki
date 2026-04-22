@@ -1,3 +1,3 @@
-問題：https://atcoder.jp/contests/abc114/tasks/abc114_c
-解答（えすびて）：https://atcoder.jp/contests/abc114/submissions/75171014
-* poset何も関係ないですが…
+* 問題：https://atcoder.jp/contests/abc114/tasks/abc114_c
+* 解答（えすびて）：https://atcoder.jp/contests/abc114/submissions/75171014
+  * poset何も関係ないですが…
